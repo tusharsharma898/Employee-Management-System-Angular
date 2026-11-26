@@ -1,59 +1,174 @@
-# AngularProject123
+\# Employee Management System – Angular Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.3.
 
-## Development server
 
-To start a local development server, run:
+An Angular-based frontend for an Employee Management System. It connects to an ASP.NET Core Web API and uses JWT authentication for secure access.
+
+
+
+\## 🚀 Technologies Used
+
+
+
+\- Angular
+
+\- TypeScript
+
+\- HTML5 \& CSS3
+
+\- Bootstrap
+
+\- Font Awesome
+
+\- JWT Authentication
+
+\- REST API Integration
+
+
+
+\## ✨ Features
+
+
+
+\- User Login and Registration
+
+\- JWT-based Authentication
+
+\- Employee Management
+
+\- Role-based Route Protection
+
+\- User Profile Management
+
+\- Change Password
+
+\- Home, About, Contact and Support Pages
+
+\- Integration with ASP.NET Core Web API
+
+
+
+\## ⚙️ Prerequisites
+
+
+
+Make sure you have installed:
+
+
+
+\- Node.js
+
+\- npm
+
+\- Angular CLI
+
+
+
+\## 📥 Installation
+
+
+
+1\. Clone the repository:
+
+
+
+&#x20;  ```bash
+
+&#x20;  git clone https://github.com/tusharsharma898/Employee-Management-System-Angular.git
+
+&#x20;  ```
+
+
+
+2\. Navigate to the project directory:
+
+
+
+&#x20;  ```bash
+
+&#x20;  cd Employee-Management-System-Angular
+
+&#x20;  ```
+
+
+
+3\. Install dependencies:
+
+
+
+&#x20;  ```bash
+
+&#x20;  npm install
+
+&#x20;  ```
+
+
+
+4\. Start the Angular development server:
+
+
+
+&#x20;  ```bash
+
+&#x20;  ng serve
+
+&#x20;  ```
+
+
+
+5\. Open your browser:
+
+
+
+&#x20;  `http://localhost:4200`
+
+
+
+\## 🔗 Backend API
+
+
+
+This frontend connects to the ASP.NET Core Employee Management API.
+
+
+
+\*\*Backend Repository:\*\*  
+
+https://github.com/tusharsharma898/Employee-Management-System-API
+
+
+
+Make sure the backend API is running and the API base URL configured in the Angular services matches your backend URL.
+
+
+
+\## 🛠️ Build
+
+
+
+To create a production build:
+
+
 
 ```bash
-ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
 ng build
+
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
-## Running unit tests
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+The generated files will be available in the `dist/` directory.
 
-```bash
-ng test
-```
 
-## Running end-to-end tests
 
-For end-to-end (e2e) testing, run:
+\## 👨‍💻 Author
 
-```bash
-ng e2e
-```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
-## Additional Resources
+\*\*Tushar Sharma\*\*
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+GitHub: https://github.com/tusharsharma898
+
