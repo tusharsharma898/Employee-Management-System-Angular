@@ -1,0 +1,83 @@
+<div class="container d-flex justify-content-center mt-5">
+
+  <div class="card w-50 shadow">
+
+    <div class="card-header bg-info text-center">
+      <h2 class="text-white">Register</h2>
+    </div>
+
+    <div class="card-body">
+
+      <!-- Username -->
+      <div class="mb-3">
+        <label class="form-label">Username</label>
+        <input
+          type="text"
+          class="form-control"
+          name="userName"
+          [(ngModel)]="registerModel.userName"
+          placeholder="Enter username">
+      </div>
+
+      <!-- Email -->
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input
+          type="email"
+          class="form-control"
+          name="email"
+          [(ngModel)]="registerModel.email"
+          placeholder="Enter email">
+      </div>
+
+      <!-- Phone Number -->
+      <div class="mb-3">
+        <label class="form-label">Phone Number</label>
+        <input
+          type="tel"
+          class="form-control"
+          name="phoneNumber"
+          [(ngModel)]="registerModel.phoneNumber"
+          placeholder="Enter phone number">
+      </div>
+
+      <!-- Password -->
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input
+          type="password"
+          class="form-control"
+          name="password"
+          [(ngModel)]="registerModel.password"
+          placeholder="Enter password">
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="mb-3">
+        <label class="form-label">Confirm Password</label>
+        <input
+          type="password"
+          class="form-control"
+          name="confirmPassword"
+          [(ngModel)]="registerModel.confirmPassword"
+          placeholder="Confirm password">
+      </div>
+
+      <!-- Register Button -->
+      <div class="text-center">
+        <button
+          class="btn btn-info w-50"
+          type="button"
+          (click)="registerClick()">
+          Register
+        </button>
+      </div>
+         <p class="mt-3 mb-1 text-center">
+           Already have an account?
+          <a routerLink="/login">Login</a>
+         </p>
+      </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,114 @@
+<div class="row border p-2 m-2">
+    <div class="col-9">
+        <h2 class="text-primary">Employee List</h2>
+    </div>
+    <div class="col-3" *ngIf="loginService.hasAnyRole(['Admin'])">
+        <button class="btn btn-info form-control" data-bs-target="#newEmployee" data-bs-toggle="modal">
+           <i class="fa fa-plus"></i> Add New Employee
+        </button>
+    </div>
+</div>
+<div class=" container rounded border p-2 m-10">
+    <p>Employee count: {{ employeeList.length }}</p>
+    <table class="table table-hover table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Address</th>
+                <th>Salary</th>
+                <th *ngIf="loginService.hasAnyRole(['Admin'])">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let emp of employeeList">
+                <td>{{emp.name}}</td>
+                <td>{{emp.address}}</td>
+                <td>{{emp.salary}}</td>
+                <td *ngIf="loginService.hasAnyRole(['Admin'])">
+                     <button class="btn btn-info" data-bs-target="#editEmployee" data-bs-toggle="modal" (click)="editClick(emp)">
+                        <i class="fa fa-edit"></i> Edit
+                      </button>
+
+                    <button class="btn btn-danger" (click)="Delete(emp.id)">
+                        <i class="fa fa-trash"></i> Delete
+                    </button>
+                </td>
+
+            </tr>
+        </tbody>
+    </table>
+</div>
+<div class="modal" tabindex="-1" role="dialog" id="newEmployee" *ngIf="loginService.hasAnyRole(['Admin'])">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header bg-info text-white">
+        <h5 class="modal-title">Add Employee</h5>
+<div class="d-flex">
+    <button type="button"
+            class="close ms-auto"
+            data-bs-dismiss="modal"
+            aria-label="Close">
+        🗵
+    </button>
+</div>
+      </div>
+      <div class="modal-body">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter name"  [(ngModel)]="newEmployee.name">
+            </div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <input type="text" class="form-control" id="address" placeholder="Enter address"  [(ngModel)]="newEmployee.address">
+            </div>
+            <div class="form-group">
+                <label for="salary">Salary</label>
+                <input type="number" class="form-control" id="salary" placeholder="Enter salary"  [(ngModel)]="newEmployee.salary">
+            </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal" (click)="saveClick()">
+               Save changes
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal" tabindex="-1" role="dialog" id="editEmployee" *ngIf="loginService.hasAnyRole(['Admin'])">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header bg-info text-white">
+        <h5 class="modal-title">Edit Employee</h5>
+<div class="d-flex">
+    <button type="button"
+            class="close ms-auto"
+            data-bs-dismiss="modal"
+            aria-label="Close">
+        🗵
+    </button>
+</div>
+      </div>
+      <div class="modal-body">
+            <div class="form-group row">
+                <label for="name">Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter name" [(ngModel)]="editEmployee.name">
+            </div>
+            <div class="form-group">
+                <label for="address">Address</label>
+                <input type="text" class="form-control" id="address" placeholder="Enter address" [(ngModel)]="editEmployee.address">
+            </div>
+            <div class="form-group">
+                <label for="salary">Salary</label>
+                <input type="number" class="form-control" id="salary" placeholder="Enter salary" [(ngModel)]="editEmployee.salary">
+            </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+             <button type="button" class="btn btn-primary" data-bs-dismiss="modal" (click)="updateClick()">
+               Save changes
+               </button>
+          </div>
+    </div>
+  </div>
+</div>
